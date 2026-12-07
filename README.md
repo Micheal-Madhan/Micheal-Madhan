@@ -26,7 +26,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Developer with 4+ years of experience** in designing and developing enterprise applications using **Angular, TypeScript, JavaScript, .NET, REST APIs, SQL and Elasticsearch**.
+I'm a **Software Developer with 5+ years of experience** in designing and developing enterprise applications using **Angular, TypeScript, JavaScript, .NET, REST APIs, SQL and Elasticsearch**.
 
 Currently working as a **Senior Application Developer at TCS**, focusing on enterprise banking applications and digital banking solutions.
 
